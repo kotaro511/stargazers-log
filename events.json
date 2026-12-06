@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "microsoft/vscode",
+    "description": "A code editor for building and debugging modern applications.",
+    "url": "https://github.com/microsoft/vscode",
+    "starredAt": "2025-03-12"
+  },
+  {
+    "repository": "facebook/react",
+    "description": "A library for building user interfaces.",
+    "url": "https://github.com/facebook/react",
+    "starredAt": "2025-02-08"
+  },
+  {
+    "repository": "torvalds/linux",
+    "description": "The Linux kernel source tree.",
+    "url": "https://github.com/torvalds/linux",
+    "starredAt": "2025-01-19"
+  }
+]
